@@ -1,1 +1,1 @@
-# ![Diagram](file:///E:/competitions/%CE%9A%CF%81%CE%AE%CE%BD%CE%B7/upload/1.%CE%913_front.jpg)
+.
